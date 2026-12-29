@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canaryforge"
+version = "0.1.0"
+description = "Generate canary tokens (decoy files, canary URLs, DNS canary hostnames) for your own systems, run a local listener, and see which tokens triggered."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "EityQ" }]
+
+[project.scripts]
+canaryforge = "canaryforge.cli:main"
+
+[tool.setuptools]
+packages = ["canaryforge"]
