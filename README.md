@@ -268,6 +268,8 @@ output if you want to alert on triggers from a script.
 
 ## Tests
 
+Full list of every test case: [TESTS.md](TESTS.md)
+
 ```bash
 python3 -m unittest discover -s tests -t .
 ```
